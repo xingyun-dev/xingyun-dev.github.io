@@ -1,20 +1,18 @@
 ---
-title: 以flask为后端的项目
+title: 以flask为后端的博客项目——星云小窝
 date: 2024-03-22
-sidebar: 'auto'
+sidebar: auto
 categories:
- - 项目
+  - "项目"
 tags:
- - flask
+  - "flask"
 publish: true
+isShowComments: true
 ---
 
-::: tip
+::: tip 
 该项目是基于flask框架为后端以及bootstrap为前端框架搭建的博客项目,
 :::
 
-<!--more-->
-
-
-
-
+*阅读量：*  [javascript:;](javascript:;)
+    评 论：
