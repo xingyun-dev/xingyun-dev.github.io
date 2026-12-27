@@ -37,7 +37,9 @@ jobs:
             "dist/docs/三叶青图像识别项目/index.html" \
             "dist/docs/vuepress搭建个人文档/项目的目录结构.html" \
             "dist/docs/以flask为后端的博客项目/flask项目的部署.html" \
-            "dist/docs/amazon-listing-kit/index.html"; do
+            "dist/docs/amazon-listing-kit/index.html" \
+            "dist/docs/amazon-listing-kit/全流程14节点与核心算法解析.html" \
+            "dist/docs/amazon-listing-kit/跨境电商名词与报错代码速查.html"; do
             if [ ! -f "$f" ]; then
               echo "::error::Missing required page: $f"
               exit 1
@@ -45,8 +47,8 @@ jobs:
           done
           html_count=$(find dist -name '*.html' | wc -l)
           echo "HTML count: $html_count"
-          if [ "$html_count" -lt 44 ]; then
-            echo "::error::Too few HTML files ($html_count < 44); aborting deploy to protect live site."
+          if [ "$html_count" -lt 50 ]; then
+            echo "::error::Too few HTML files ($html_count < 50); aborting deploy to protect live site."
             exit 1
           fi
           mp3_count=$(find dist -name '*.mp3' | wc -l)
