@@ -1,4 +1,5 @@
 #!/usr/bin/env sh
+# [已弃用] 部署已由 .github/workflows/deploy.yml (GitHub Actions) 取代，请勿再手动强推 master。
 
 # 确保脚本抛出遇到的错误
 set -e

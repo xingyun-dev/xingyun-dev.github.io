@@ -17,14 +17,8 @@ module.exports = {
     }
   },
 
-  //禁用webpack的最小化优化。(我在生成静态文件时，如果不禁用会导致并不能生成正常的静态文件,或许是我的版本不兼容问题？)
-  chainWebpack: config => {
-    if (process.env.NODE_ENV === "production") {
-      config.optimization.minimize(false);
-    }
-  },
-
-
+  // 根目录 README.md 仅作为 GitHub 仓库说明，站点首页使用 index.md
+  patterns: ['**/*.md', '**/*.vue', '!README.md', '!node_modules/**'],
 
   head: head,
   plugins: plugins,   //  插件

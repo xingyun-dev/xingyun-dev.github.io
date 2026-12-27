@@ -15,7 +15,6 @@
   },
   "description": "单纯的个人项目文档",
   "dependencies": {
-    "@vuepress-reco/vuepress-plugin-bgm-player": "^1.1.4",
     "@vuepress-reco/vuepress-plugin-loading-page": "^1.6.13",
     "@vuepress-reco/vuepress-plugin-pagation": "^1.6.17",
     "vuepress-plugin-code-copy": "^1.0.6",

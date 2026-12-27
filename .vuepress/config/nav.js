@@ -22,6 +22,10 @@ module.exports = [
         "link": "/docs/vuepress搭建个人文档/"
         },
         {
+        "text": "amazon-listing-kit",
+        "link": "/docs/amazon-listing-kit/"
+        },
+        {
         "text": "以flask为后端的博客项目",
         "link": "/docs/以flask为后端的博客项目/"
         },

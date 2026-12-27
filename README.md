@@ -1,38 +1,35 @@
----
-home: true  #指定该页为首页
-heroText: 星云文档   #居中显示的文本
+# 星云文档
 
-tagline: 烦死了
+基于 [VuePress 1.x](https://vuepress.vuejs.org/zh/) 与 [vuepress-theme-reco](https://vuepress-theme-reco.recoluan.com/) 搭建的个人文档站，记录项目经验与学习笔记。
 
+站点地址：<https://xingyun-dev.github.io/>
 
-# heroImage: /hero.png  
-# heroImageStyle: {
-#   maxWidth: '600px',
-#   width: '100%',
-#   display: block,
-#   margin: '9rem auto 2rem',
-#   background: '#fff',
-#   borderRadius: '1rem',
-# }
+## 分支说明
 
-# 背景图
-# bgImage: '/img/bg2.jpg'
+| 分支 | 用途 |
+| --- | --- |
+| `main_xing` | 站点源码分支，日常修改都提交到这里 |
+| `master` | GitHub Pages 发布分支，由 GitHub Actions 自动构建并强制覆盖，请勿手动修改 |
 
-bgImageStyle: {   #背景图片样式
-  height: '400px'
-}
+推送到 `main_xing` 后，[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) 会自动构建并发布到 `master`。构建产物不再入库。
 
+## 本地开发
 
-isShowTitleInHome: false
-actionText: Guide
-actionLink: /views/other/guide
-features:
-- title: Yesterday
-  details: 开发一款看着开心、写着顺手的 vuepress 博客主题
-- title: Today
-  details: 希望帮助更多的人花更多的时间在内容创作上，而不是博客搭建上
-- title: Tomorrow
-  details: 希望更多的爱好者能够参与进来，帮助这个主题更好的成长
----
+建议使用 Node.js 16（高版本 Node 需设置 `NODE_OPTIONS=--openssl-legacy-provider`）。
 
-<Font />
+```bash
+npm install
+npm run dev     # 本地预览
+npm run build   # 构建到 dist/
+```
+
+## 目录结构
+
+- `index.md`：站点首页（根目录 `README.md` 仅作仓库说明，不参与站点构建）
+- `docs/`：文档内容
+- `.vuepress/`：站点配置、主题与静态资源
+
+## 版权
+
+- 代码与配置：[MIT License](LICENSE)
+- 文章内容：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)
